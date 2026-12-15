@@ -1,5 +1,5 @@
 nama = "Rafif Al Faris"
-hobi = "Coding"
+hobi = "Olahraga dan Musik"
 alamat = "Paremono"
 kota = "Magelang"
 provinsi = "Jawa Tengah"
